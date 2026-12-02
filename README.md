@@ -39,8 +39,8 @@ Serial output: sout = Q[3]   (the bit about to be shifted out)
     assign sout = Q[3];
 endmodule
 
-##Testbench program
-
+##TESTBENCH PROGRAM##
+    
     module tb6;
     reg  clk, rst, sin;
     wire sout;
